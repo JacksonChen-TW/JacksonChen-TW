@@ -1,6 +1,6 @@
 # Li-Ting Chen 陳立庭
 
-**Robotics, Embedded Systems & Edge AI** — junior in the 應用科技學士學位學程電資技術組 (Applied Technology, Electrical & Computer Technology) at Taiwan Tech (ranked 1st in class), based in Taipei, Taiwan. Open to Summer 2027 internships.
+**Robotics, Embedded Systems & Edge AI** — junior in the  Electrical & Computer Engeering at Taiwan Tech (ranked 1st in class), based in Taipei, Taiwan. Open to Summer 2027 internships.
 
 I build systems where hardware, firmware, and machine learning meet: from a RISC-V SoC with an on-chip neural-network accelerator, to industrial visual inspection, to robot simulation and mobile apps.
 
